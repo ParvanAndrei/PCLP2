@@ -1,10 +1,10 @@
 #include <iostream>
-#include "Date.h"
-using namespace std;
+#include "Complex.h"
 
 int main()
 {
-    cout << "Hello to POO laboratory on GitHub!" << endl;
-    Date d(35, 14, 1994);
-    return 0;
+	std::cout << "Laborator 6" << std::endl;
+
+
+	return 0;
 }
